@@ -11,7 +11,7 @@ export default {
   ],
   theme: {
     extend: {
-      // Shared EnigmaMachineDev dark-green palette (same values as SoulframeTools'
+      // Shared Enigma Machine Studio dark-green palette (same values as SoulframeTools'
       // `sf` tokens). Namespaced as `brand` so it survives a site rename.
       colors: {
         brand: {

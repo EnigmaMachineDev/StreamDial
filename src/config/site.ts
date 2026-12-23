@@ -10,7 +10,7 @@ export const SITE_NAME = 'StreamDial'
 export const SITE_NAME_SHORT = 'StreamDial'
 
 /** Org that builds and owns the site (footer attribution). */
-export const ORG_NAME = 'EnigmaMachineDev'
+export const ORG_NAME = 'Enigma Machine Studio'
 
 /** Tagline / one-line description used in metadata and the hero. */
 export const SITE_TAGLINE =
